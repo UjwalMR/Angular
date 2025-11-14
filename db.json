@@ -1,0 +1,27 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Alice Sharma",
+      "email": "alice@example.com",
+      "position": "Analyst",
+      "salary": 45000,
+      "state": "Karnataka"
+    },
+    {
+      "id": 2,
+      "name": "Rahul Verma",
+      "email": "rahul@example.com",
+      "position": "Developer",
+      "salary": 60000,
+      "state": "Maharashtra"
+    }
+  ],
+  "states": [
+    { "id": 1, "name": "Karnataka" },
+    { "id": 2, "name": "Maharashtra" },
+    { "id": 3, "name": "Tamil Nadu" },
+    { "id": 4, "name": "Kerala" },
+    { "id": 5, "name": "Delhi" }
+  ]
+}
